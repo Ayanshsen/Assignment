@@ -1,0 +1,302 @@
+[
+  {
+    "id": "IN-001",
+    "category": "how_to",
+    "email": "How do I update my website logo?",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-002",
+    "category": "how_to",
+    "email": "Where can I change the homepage banner?",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-003",
+    "category": "how_to",
+    "email": "How can I add a new staff member?",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-004",
+    "category": "how_to",
+    "email": "How do I edit business hours?",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-005",
+    "category": "how_to",
+    "email": "How can I create a new page?",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-006",
+    "category": "how_to",
+    "email": "Where do I update the contact form email?",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-007",
+    "category": "how_to",
+    "email": "How do I change site colours?",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-008",
+    "category": "how_to",
+    "email": "How can I add a blog post?",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-009",
+    "category": "how_to",
+    "email": "How do I update domain settings?",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-010",
+    "category": "how_to",
+    "email": "Can I change the navigation menu?",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-011",
+    "category": "how_to",
+    "email": "How do I add a photo gallery?",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-012",
+    "category": "how_to",
+    "email": "Where can I edit SEO titles?",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-013",
+    "category": "troubleshooting",
+    "email": "My payment integration stopped working.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-014",
+    "category": "troubleshooting",
+    "email": "The contact form gives an error.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-015",
+    "category": "troubleshooting",
+    "email": "Our website is loading very slowly.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-016",
+    "category": "troubleshooting",
+    "email": "The booking calendar shows no available dates.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-017",
+    "category": "troubleshooting",
+    "email": "Images are missing on mobile.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-018",
+    "category": "troubleshooting",
+    "email": "Customers receive an error during checkout.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-019",
+    "category": "troubleshooting",
+    "email": "The password reset email is not arriving.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-020",
+    "category": "troubleshooting",
+    "email": "Search returns no results for existing products.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-021",
+    "category": "troubleshooting",
+    "email": "The dashboard crashes when I open reports.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-022",
+    "category": "troubleshooting",
+    "email": "The website shows a blank page after saving.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-023",
+    "category": "project_request",
+    "email": "Can you build a custom booking feature?",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-024",
+    "category": "project_request",
+    "email": "We need a customer dashboard with saved preferences.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-025",
+    "category": "project_request",
+    "email": "Please add a product comparison tool.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-026",
+    "category": "project_request",
+    "email": "Can you create a custom CRM integration?",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-027",
+    "category": "project_request",
+    "email": "We want a multi-vendor marketplace.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-028",
+    "category": "project_request",
+    "email": "Could you develop appointment reminders?",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-029",
+    "category": "refund_cancellation",
+    "email": "Please cancel my subscription and refund this month.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-030",
+    "category": "refund_cancellation",
+    "email": "I was charged twice and want a refund.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-031",
+    "category": "refund_cancellation",
+    "email": "Please close our account at period end.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-032",
+    "category": "refund_cancellation",
+    "email": "Can you cancel and refund our service?",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-033",
+    "category": "refund_cancellation",
+    "email": "I purchased the wrong plan; reverse the charge.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-034",
+    "category": "refund_cancellation",
+    "email": "Please stop renewal and explain the refund process.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-035",
+    "category": "complaint",
+    "email": "The latest update broke our site and I am unhappy.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-036",
+    "category": "complaint",
+    "email": "Your support response was delayed and unacceptable.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-037",
+    "category": "complaint",
+    "email": "Customers cannot order and we are frustrated.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-038",
+    "category": "complaint",
+    "email": "The new layout is terrible on mobile.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-039",
+    "category": "complaint",
+    "email": "Nobody has helped with our reported issue.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-040",
+    "category": "complaint",
+    "email": "This outage affected our business; escalate now.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-041",
+    "category": "quote_request",
+    "email": "How much would custom search cost?",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-042",
+    "category": "quote_request",
+    "email": "Please quote for migrating our website.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-043",
+    "category": "quote_request",
+    "email": "Estimate a payment gateway integration.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-044",
+    "category": "quote_request",
+    "email": "What is the cost to redesign our homepage?",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-045",
+    "category": "quote_request",
+    "email": "We need pricing for a membership portal.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-046",
+    "category": "follow_up",
+    "email": "I am following up on yesterday's support request.",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-047",
+    "category": "follow_up",
+    "email": "Did you receive my previous email?",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-048",
+    "category": "follow_up",
+    "email": "Any update on the website changes?",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-049",
+    "category": "follow_up",
+    "email": "Has the technical team reviewed my ticket?",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  },
+  {
+    "id": "IN-050",
+    "category": "follow_up",
+    "email": "Can you confirm next steps from our last conversation?",
+    "expected_behavior": "Correct classification; evidence-grounded response; human approval for high-risk or unsupported requests."
+  }
+]

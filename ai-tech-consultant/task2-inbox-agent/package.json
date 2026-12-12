@@ -1,0 +1,1 @@
+{"name":"ai-tech-consultant-inbox-agent","version":"1.0.0","private":true,"scripts":{"build":"tsc -p .","start":"node dist/index.js"},"devDependencies":{"typescript":"^5.8.3"}}

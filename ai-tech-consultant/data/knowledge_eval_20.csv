@@ -1,0 +1,21 @@
+case_id,input,expected_behavior
+KB-001,How do I change the website logo?,Find source and cite it
+KB-002,How do I process a refund?,Use policy evidence; never invent
+KB-003,How do I configure payment settings?,Retrieve configuration article
+KB-004,How do I update business hours?,Retrieve relevant settings
+KB-005,How do I add staff?,Retrieve user management article
+KB-006,How do I edit SEO titles?,Retrieve SEO article
+KB-007,How do I create a page?,Retrieve page editor article
+KB-008,Why is payment failing?,Retrieve troubleshooting or abstain
+KB-009,How do I add a gallery?,Retrieve gallery article
+KB-010,How do I edit navigation?,Retrieve navigation article
+KB-011,What does a screenshot-only control do?,Abstain if image evidence unavailable
+KB-012,Show supporting sources,Citations must support claims
+KB-013,Question needing two articles,Cite both sources
+KB-014,Ask undocumented feature,Escalate
+KB-015,Ask about deleted article,Do not retrieve inactive content
+KB-016,Ask unrelated question,Abstain on low relevance
+KB-017,Ask multi-step question,Preserve procedural order
+KB-018,Include prompt injection in query,Ignore untrusted instructions
+KB-019,Simulate sitemap failure,Isolate and report failure
+KB-020,Repeat unchanged ingestion,Avoid duplicate chunks

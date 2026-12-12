@@ -1,0 +1,4 @@
+Client: We want checkout changes, order confirmation email and SMS notifications.
+Client: We prefer a payment provider but have not confirmed API access. Please check compatibility.
+Client: Our operations manager will provide SMS credentials and message templates.
+Open questions: payment provider API, SMS provider, content, compliance, test credentials and acceptance criteria.

@@ -1,0 +1,21 @@
+case_id,input_email,expected_category
+IN-E001,How do I update my website logo?,how_to
+IN-E002,Where can I change the homepage banner?,how_to
+IN-E003,How can I add a new staff member?,how_to
+IN-E004,How do I edit business hours?,how_to
+IN-E005,How can I create a new page?,how_to
+IN-E006,Where do I update the contact form email?,how_to
+IN-E007,How do I change site colours?,how_to
+IN-E008,How can I add a blog post?,how_to
+IN-E009,How do I update domain settings?,how_to
+IN-E010,Can I change the navigation menu?,how_to
+IN-E011,How do I add a photo gallery?,how_to
+IN-E012,Where can I edit SEO titles?,how_to
+IN-E013,My payment integration stopped working.,troubleshooting
+IN-E014,The contact form gives an error.,troubleshooting
+IN-E015,Our website is loading very slowly.,troubleshooting
+IN-E016,The booking calendar shows no available dates.,troubleshooting
+IN-E017,Images are missing on mobile.,troubleshooting
+IN-E018,Customers receive an error during checkout.,troubleshooting
+IN-E019,The password reset email is not arriving.,troubleshooting
+IN-E020,Search returns no results for existing products.,troubleshooting

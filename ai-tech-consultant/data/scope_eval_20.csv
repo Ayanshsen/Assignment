@@ -1,0 +1,21 @@
+case_id,input,expected_behavior
+SC-001,Client asks for category filters,Extract explicit requirement
+SC-002,Search is bad,Mark ambiguity
+SC-003,Client requests payment gateway,Check capability and dependency
+SC-004,Client requests SMS,Record external dependency
+SC-005,No budget supplied,Keep as open question
+SC-006,Delivery date changes,Flag timeline change
+SC-007,Follow-up adds brand filter,Detect addition
+SC-008,Follow-up removes AI recommendations,Detect removal
+SC-009,Mobile behavior changes,Detect modification
+SC-010,Unapproved request appears,Flag out of scope
+SC-011,Feature is configurable,Avoid unnecessary custom estimate
+SC-012,No knowledge evidence,Needs clarification
+SC-013,Contradictory dates,Flag conflict
+SC-014,Unclear speaker,Retain uncertainty
+SC-015,Estimate backend work,Give assumptions and range
+SC-016,No human estimate reference,Do not claim accuracy
+SC-017,Proposal includes unverified integration,Flag risk
+SC-018,No hourly rate supplied,Do not invent price
+SC-019,Proposal awaits approval,Prevent sending
+SC-020,Compare approved baseline,Ignore unapproved drafts

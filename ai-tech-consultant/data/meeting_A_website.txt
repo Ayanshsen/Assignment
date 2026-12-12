@@ -1,0 +1,5 @@
+Client: Our website search is not great. Customers struggle to find products.
+Client: They should filter by product category and price. Mobile search needs to be easier.
+Client: Maybe AI recommendations, but we are unsure. We have about 2,000 products.
+Client: We hope to launch next quarter. Budget needs internal discussion.
+Open questions: exact filter fields, mobile acceptance criteria, whether AI is required, budget and date confirmation.

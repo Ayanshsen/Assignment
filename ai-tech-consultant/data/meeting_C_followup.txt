@@ -1,0 +1,6 @@
+Client: This continues the website search project from Meeting A.
+Client: Add brand filtering as well as category and price. This is new.
+Client: Remove the separate mobile results layout; make the existing page responsive instead.
+Client: Remove AI recommendations from this phase.
+Client: First release is now wanted in six weeks rather than next quarter.
+Open questions: confirm date, brand data quality, acceptance criteria and feasibility of the revised schedule.
